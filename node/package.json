@@ -1,0 +1,6 @@
+{
+  "name": "node-runtime",
+  "version": "1.0.0",
+  "description": "Script comparativa Node.js - Kevin Singo",
+  "main": "index.js"
+}
